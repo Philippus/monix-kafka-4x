@@ -120,7 +120,7 @@ lazy val commonDependencies = Seq(
   ),
   libraryDependencies ++= Seq(
     "io.monix"                   %% "monix-reactive"   % monixVersion,
-    "com.typesafe.scala-logging" %% "scala-logging"    % "3.9.6",
+    "com.typesafe.scala-logging" %% "scala-logging"    % "4.0.0",
     "com.typesafe"                % "config"           % "1.4.10",
     "org.slf4j"                   % "log4j-over-slf4j" % "2.0.20",
     // For testing ...
